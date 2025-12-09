@@ -1,0 +1,31 @@
+{
+    "inicio": 1765295758.6117775,
+    "etapas": [
+        {
+            "nome": "GeracaoMapa",
+            "duracao": 0.1,
+            "detalhes": {}
+        },
+        {
+            "nome": "Modelagem",
+            "duracao": 0.2,
+            "detalhes": {}
+        },
+        {
+            "nome": "PreProcessamento",
+            "duracao": 0.1,
+            "detalhes": {}
+        },
+        {
+            "nome": "OtimizacaoQuantica",
+            "duracao": 0.15427350997924805,
+            "detalhes": {}
+        },
+        {
+            "nome": "PosProcessamento",
+            "duracao": 0.05,
+            "detalhes": {}
+        }
+    ],
+    "tempo_total": 0.7092440128326416
+}
